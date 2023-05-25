@@ -17,10 +17,30 @@ List of supported LLM vendors:
 ```ruby
 openai = LLM::OpenAI.new(api_key: ENV["OPENAI_API_KEY"])
 cohere = LLM::Cohere.new(api_key: ENV["COHERE_API_KEY"])
-cohere = LLM::HuggingFace.new(api_key: ENV["HUGGING_FACE_API_KEY"])
-cohere = LLM::Replicate.new(api_key: ENV["REPLICATE_API_KEY"])
+hugging_face = LLM::HuggingFace.new(api_key: ENV["HUGGING_FACE_API_KEY"])
+replicate = LLM::Replicate.new(api_key: ENV["REPLICATE_API_KEY"])
 google_palm = LLM::GooglePalm.new(api_key: ENV["GOOGLE_PALM_API_KEY"])
 ```
+
+### Methods
+#### Generating embeddings
+`embed(text:)` method generates and returns an embedding.
+```ruby
+openai.embed(text:)
+```
+
+#### Generating completion
+`complete(prompt:)` generates a completion for a given prompt.
+```ruby
+openai.complete(prompt:)
+```
+
+#### Generating chat completion
+`chat(message:)` generates a chat completion for a given prompt.
+```ruby
+openai.chat(message:)
+```
+
 
 
 
