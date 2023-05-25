@@ -76,7 +76,7 @@ client.similarity_search_by_vector(
 )
 ```
 
-`ask(question:)` generates an embedding for the passed-in question, search the vector database for closest embeddings and then passes these as context to the LLM to generate an answer to the question.
+`ask(question:)` generates an embedding for the passed-in question, searches the vector database for closest embeddings and then passes these as context to the LLM to generate an answer to the question.
 ```ruby
 client.ask(
   question:
