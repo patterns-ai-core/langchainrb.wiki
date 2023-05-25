@@ -60,3 +60,28 @@ client.add_texts(
   ]
 )
 ```
+
+#### Retrieving Data
+`similarity_search_by_vector(embedding:, k:)` searches the vector database for the closest `k` number of embeddings.
+```ruby
+client.similarity_search_by_vector(
+  embedding:,
+  k: # number of results to be retrieved
+)
+```
+
+`client.similarity_search(query:, k:)` generates an embedding for the query and searches the vector database for the closest `k` number of embeddings.
+```ruby
+client.similarity_search_by_vector(
+  embedding:,
+  k: # number of results to be retrieved
+)
+```
+
+`ask(question:)` generates an embedding for the passed-in question, search the vector database for closest embeddings and then passes these as context to the LLM to generate an answer to the question.
+```ruby
+client.ask(
+  question:
+)
+```
+
