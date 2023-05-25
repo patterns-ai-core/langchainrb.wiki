@@ -1,5 +1,3 @@
-## Vector Databases
-
 Langchain.rb provides a common interface to interact with all supported vector databases.
 
 List of supported vector databases:
