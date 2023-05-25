@@ -42,8 +42,6 @@ weaviate.create_default_schema
 #### Adding Data
 You can add data with:
 1. `add_data(path:, paths:)` to add any kind of data type or
-2. `add_texts(texts:)` to only add textual data
-
 ```ruby
 my_pdf = Langchain.root.join("path/to/my.pdf")
 my_text = Langchain.root.join("path/to/my.txt")
@@ -53,6 +51,7 @@ my_csv = Langchain.root.join("path/to/my.csv")
 weaviate.add_data(paths: [my_pdf, my_text, my_docx, my_csv])
 ```
 
+2. `add_texts(texts:)` to only add textual data
 ```ruby
 client.add_texts(
   texts: [
