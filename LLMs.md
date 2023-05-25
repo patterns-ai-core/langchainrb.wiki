@@ -1,3 +1,4 @@
+### LLMs
 Langchain.rb provides a common interface to interact with all supported Large Language Models (LLMs).
 
 List of supported LLM vendors:
