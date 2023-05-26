@@ -10,3 +10,9 @@ If bundler is not being used to manage dependencies, install the gem by executin
 ```ruby
 $ gem install langchainrb
 ```
+
+# Logging
+LangChain.rb uses standard logging mechanisms and defaults to :debug level. Most messages are at info level, but we will add debug or warn statements as needed. To show all log messages:
+```ruby
+Langchain.logger.level = :info
+```
