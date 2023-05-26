@@ -9,7 +9,7 @@ List of supported vector databases:
 | [Qdrant](https://qdrant.tech/)   | `ENV["QDRANT_URL"]`, `ENV["QDRANT_API_KEY"]` | `gem "qdrant-ruby", "~> 0.9.0"`
 | [Weaviate](https://weaviate.io/) | `ENV["WEAVIATE_URL"]`, ENV["WEAVIATE_API_KEY"] | `gem "weaviate-ruby", "~> 0.8.0"`
 
-### Usage
+# Usage
 
 1. Pick vector database from list above and install the gem listed under **Gem Requirements**
 2. Set the environment variable(s) listed under **ENV Requirements**
