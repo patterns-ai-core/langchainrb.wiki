@@ -20,7 +20,7 @@ require "langchain"
 ### [Processors](https://github.com/andreibondarev/langchainrb/wiki/4.-Preparing-Data#processors)
 Processors load and parse/process various data types such as CSVs, PDFs, Word documents, HTML pages, and others.
 
-### [Chunkers](https://github.com/andreibondarev/langchainrb/wiki/4.-Preparing-Data#chunking-data)
+### [Chunkers](https://github.com/andreibondarev/langchainrb/wiki/4.-Preparing-Data#chunkers)
 Chunkers split data based on various available options such as delimeters, chunk sizes or custom-defined functions. Chunkers are used when data needs to be split up before being imported in vector databases.
 
 ### [Prompts](https://github.com/andreibondarev/langchainrb/wiki/2.-Prompts)
