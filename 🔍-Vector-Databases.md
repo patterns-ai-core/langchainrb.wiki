@@ -28,16 +28,16 @@ qdrant   = Vectorsearch::Qdrant.new(...)
 pinecone = Vectorsearch::Pinecone.new(...)
 chrome   = Vectorsearch::Chroma.new(...)
 ```
-### Methods
+## Methods
 
-#### Schema Creation
+### Schema Creation
 `create_default_schema()` creates default schema in your vector database.
 ```ruby
 weaviate.create_default_schema
 ```
 (We plan on offering customizable schema creation shortly)
 
-#### Adding Data
+### Adding Data
 You can add data with:
 1. `add_data(path:, paths:)` to add any kind of data type or
 ```ruby
@@ -59,7 +59,7 @@ client.add_texts(
 )
 ```
 
-#### Retrieving Data
+### Retrieving Data
 `similarity_search_by_vector(embedding:, k:)` searches the vector database for the closest `k` number of embeddings.
 ```ruby
 client.similarity_search_by_vector(
@@ -82,4 +82,3 @@ client.ask(
   question:
 )
 ```
-
