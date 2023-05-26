@@ -1,4 +1,4 @@
-We've developed experimental features that we're still trying to assess the community's feedback to.
+We've developed experimental features and we're still collecting community's feedback to them.
 
 # Agents
 Agents are semi-autonomous bots that can respond to user questions and use available to them Tools to provide informed replies. They break down problems into series of steps and define Actions (and Action Inputs) along the way that are executed and fed back to them as additional information. Once an Agent decides that it has the Final Answer it responds with it.
